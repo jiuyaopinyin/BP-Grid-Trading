@@ -1,0 +1,159 @@
+{
+  "cash_usdc": 76.9542775706,
+  "coin_amount": 0.089916051,
+  "filled_levels": [
+    155.45
+  ],
+  "grid_meta": {
+    "last_center": 155.475,
+    "price_high": 186.57,
+    "price_low": 124.38
+  },
+  "last_fill_id": "374271317",
+  "last_fill_time_ms": 1762926669,
+  "open_orders": [
+    {
+      "client_id": 1666814230,
+      "grid_type": "outer",
+      "id": "18806191155",
+      "level_price": 155.3,
+      "order_type": "Limit",
+      "price": 155.3,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1161641782,
+      "grid_type": "outer",
+      "id": "18806191252",
+      "level_price": 154.37,
+      "order_type": "Limit",
+      "price": 154.37,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1632509329,
+      "grid_type": "outer",
+      "id": "18806191411",
+      "level_price": 153.45,
+      "order_type": "Limit",
+      "price": 153.45,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1817538401,
+      "grid_type": "outer",
+      "id": "18806191624",
+      "level_price": 152.54,
+      "order_type": "Limit",
+      "price": 152.54,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2185212275,
+      "grid_type": "inner",
+      "id": "18806191861",
+      "level_price": 154.9,
+      "order_type": "Limit",
+      "price": 154.9,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2648120171,
+      "grid_type": "inner",
+      "id": "18806191990",
+      "level_price": 154.36,
+      "order_type": "Limit",
+      "price": 154.36,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2963148801,
+      "grid_type": "inner",
+      "id": "18806192084",
+      "level_price": 153.83,
+      "order_type": "Limit",
+      "price": 153.83,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2462721618,
+      "grid_type": "inner",
+      "id": "18806192151",
+      "level_price": 153.29,
+      "order_type": "Limit",
+      "price": 153.29,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1338276525,
+      "grid_type": "outer",
+      "id": "18806200749",
+      "level_price": 155.3,
+      "order_type": "Limit",
+      "price": 155.3,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1822212200,
+      "grid_type": "outer",
+      "id": "18806201061",
+      "level_price": 154.37,
+      "order_type": "Limit",
+      "price": 154.37,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 1840594196,
+      "grid_type": "outer",
+      "id": "18806201487",
+      "level_price": 153.45,
+      "order_type": "Limit",
+      "price": 153.45,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2081093766,
+      "grid_type": "inner",
+      "id": "18806202313",
+      "level_price": 154.9,
+      "order_type": "Limit",
+      "price": 154.9,
+      "side": "BUY",
+      "size": 0.04,
+      "status": "new"
+    },
+    {
+      "client_id": 2685810546,
+      "grid_type": "inner",
+      "id": "18806217551",
+      "level_price": 155.99,
+      "order_type": "Limit",
+      "price": 155.99,
+      "side": "SELL",
+      "size": 0.04,
+      "status": "new"
+    }
+  ]
+}

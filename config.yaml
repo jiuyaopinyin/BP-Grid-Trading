@@ -1,0 +1,64 @@
+# ============================
+# Backpack 网格交易脚本完整配置
+# ============================
+
+# 基础
+symbol: SOL_USDC                        # 交易对
+market_type: SPOT                       # 市场类型（仅使用现货）
+
+# ========= 自动区间 =========
+auto_range_enabled: true                # 自动按实时价格生成区间
+auto_range_pct: 0.20                    # ±20% 区间
+
+# （若关闭自动区间则使用以下固定区间）
+price_low: 120                          # 手动下限（备用）
+price_high: 210                         # 手动上限（备用）
+
+# ========= 网格参数 =========
+grid_count: 60                          # 外网格数（大区间）
+spacing_pct: 0.006                      # 外网等比间距 0.6%
+
+# ========= 预算与下单 =========
+budget_total: 100                       # 网格可用资金（已经是网格资金，不包含储备）
+budget_used_ratio: 1.0                  # 全部资金用于网格（外网+内网）
+order_amount_usd: 7                     # 每格下单金额
+min_order_usd: 5                        # Backpack 最小下单额
+
+# ========= 精度/交易所限制 =========
+price_precision: 2                      # 价格精度
+size_precision: 5                       # 数量精度
+size_step: 0.01                         # SOL 数量步进
+
+# ========= 双网参数（内网 + 外网）=========
+dual_grid_enabled: true                # 开启内外双网
+dual_inner_band_pct: 0.025             # 内网区间 ±2.5%
+dual_inner_spacing_pct: 0.0035         # 内网间距 0.35%
+dual_inner_share_of_budget: 0.4      # 总预算 35% 分给内网（内网:外网=35:65）
+
+# ========= 动态居中 =========
+recenter_enabled: true                 # 自动重心移动
+recenter_trigger_offset_pct: 0.33      # 偏离区间 1/3 时触发整体重建
+
+# ========= 市价补单逻辑 =========
+use_market_when_missed: true           # 错过挂单后可用市价补单
+market_order_trigger_pct: 0.0015       # 超过 0.15% 差价才允许市价
+market_slippage_pct: 0.001             # 预估滑点 0.1%（用于风控）
+fill_history_lookback_ms: 300000       # 成交拉取回溯窗口（毫秒）
+
+# ========= 网络设置 =========
+rest_base_url: "https://api.backpack.exchange"
+ws_public_url: "wss://ws.backpack.exchange"
+ws_private_url: "wss://ws.backpack.exchange"
+
+# ========= 签名/安全 =========
+api_key: ""       # Backpack API Key
+api_secret: ""
+signature_window_ms: 5000             # 50s 签名有效期
+
+# ========= 运行 =========
+dry_run: false                          # true=模拟，false=实盘
+polling_interval_sec: 5                 # 主循环间隔（秒）
+
+
+
+
