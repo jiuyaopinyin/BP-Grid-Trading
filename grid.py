@@ -212,12 +212,16 @@ class GridStrategy:
         return math.ceil((value - 1e-12) / step) * step
 
     def _has_open(self, open_orders: Sequence[Dict], price: float, side: str) -> bool:
+        target_price = round(price, 8)
+        target_side = side.upper()
+        active_status = {"open", "new", "partially_filled", "partiallyfilled", "partialfilled"}
         for order in open_orders:
+            status = str(order.get("status", "open")).lower()
+            if status not in active_status:
+                continue
             if (
-                round(float(order.get("price", 0.0)), 8)
-                == round(price, 8)
-                and order.get("side", "").upper() == side.upper()
-                and order.get("status", "open") == "open"
+                round(float(order.get("price", 0.0)), 8) == target_price
+                and order.get("side", "").upper() == target_side
             ):
                 return True
         return False

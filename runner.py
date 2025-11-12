@@ -621,9 +621,10 @@ class GridBot:
         fallback: Tuple[float, float],
     ) -> set:
         keys: set = set()
+        active_status = {"open", "new", "partially_filled", "partiallyfilled", "partialfilled"}
         for order in open_orders:
             status = str(order.get("status", "open")).lower()
-            if status not in {"open", "new"}:
+            if status not in active_status:
                 continue
             price = round(float(order.get("price", 0.0)), 6)
             if price <= 0:
@@ -743,12 +744,13 @@ class GridBot:
 
     def _has_open_order(self, price: float, side: str) -> bool:
         rounded = round(price, 6)
+        active_status = {"open", "new", "partially_filled", "partiallyfilled", "partialfilled"}
         for order in self.state.get("open_orders", []):
             status = str(order.get("status", "open")).lower()
             if (
                 round(float(order.get("price", 0.0)), 6) == rounded
                 and order.get("side", "").upper() == side.upper()
-                and status in {"open", "new"}
+                and status in active_status
             ):
                 return True
         return False
